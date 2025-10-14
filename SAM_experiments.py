@@ -21,24 +21,8 @@ print(datetime.datetime.now())
 # Parameters melanoma
 image_size_output = 512
 img_center_crop = False
-batch_size = 32
-nb_epoch = 10
-patience = 10
-nb_repetitions = 1
-nb_queries = 20
-query_size = batch_size
-evaluated_method_query = "None"
-mode_query = "std"
-partial_annotation = True
-certainty_threshold = 0.125
-binarization_threshold = 0.5
 nb_load_data = 0  ## If 0 --> Load all the data
-AL_warmup = 128
-feature_extracting = False
-validation_dataset = True  ## Validation dataset is currently incompatible with query sampling  --> The validation_dataset paramater is used to val for training without AL & overwrite in AL on train_model
-retrain_at_each_query = False
 model_architecture = "unet"
-save_model = False
 
 list_name_masks = ["_segmentation.png"]
 path_melanoma_dataset = '/home/jovyan/data2/isic_melanoma_2018/'
