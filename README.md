@@ -1,5 +1,5 @@
-# sam_bbox_perturbation
-Experiments on perturbed bounding boxes with the Medical Segment Anything (SAM) model
+# Experiments on SAM-like models
+Experiments on perturbed bounding boxes with the Medical Segment Anything (SAM) models
 
 ## Publication
 
