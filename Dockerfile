@@ -9,4 +9,4 @@ RUN pip install \
         opencv-python==4.8.0.76 \ 
         grad-cam==1.4.8
 
-RUN pip install git+https://github.com/facebookresearch/segment-anything.git
+RUN pip install git+https://github.com/facebookresearch/segment-anything.git@dca509fe793f601edb92606367a655c15ac00fdf
